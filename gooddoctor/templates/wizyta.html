@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>Good Doctor</h1>
+    <p>Masz umówione {{ ilosc }} wizyty</p>
+    <h2>Lista twoich pacjentów</h2>
+    <ol>
+    {% for pacjent in pacjenci %}
+    <li>{{ pacjent }}</li>
+    {% endfor %}
+    </ol>
+</body>
+</html>
