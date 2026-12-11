@@ -5,10 +5,12 @@
     <title>Title</title>
 </head>
 <body>
+    <a href="{% url 'welcome' %}">Strona główna</a>
     <h1>{{meeting.title}}</h1>
-        <p>
+    <p>
         Spotkanie na {{meeting.date}}, o
         {{meeting.start_time}}.
-        </p>
+    </p>
+
 </body>
 </html>
